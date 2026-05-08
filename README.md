@@ -423,6 +423,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp)** - MCP Server for automated reverse engineering with IDA Pro.
 - **[Israel Statistics MCP](https://github.com/reuvenaor/israel-statistics-mcp)** MCP server that provides programmatic access to the Israeli Central Bureau of Statistics (CBS) price indices and economic data.
 - **[Jean Memory](https://github.com/jonathan-politzki/your-memory)** - Premium memory consistent across all AI applications.
+- **[Jeda.ai · Visual AI](https://mcp.jeda.ai)** - Turn any thought into a strategic visual — flowcharts, mindmaps, matrices (SWOT/BCG/PESTEL), timelines, Gantt, ER, sequence, swimlane. ~2,100 business / strategy / risk frameworks built in via `recommend_framework` + `generate_framework_analysis`. Hosted MCP at `https://mcp.jeda.ai/mcp` — no install. ([docs](https://github.com/ai-dev-dojoit/jedaai-lite/blob/main/docs/mcp-quickstart.md))
 - **[Jina Reader](https://github.com/wong2/mcp-jina-reader)** - Fetch the content of a remote URL as Markdown with Jina Reader.
 - **[Jira Context MCP](https://github.com/rahulthedevil/Jira-Context-MCP)** - MCP server to provide Jira Tickets information to AI coding agents like Cursor.
 - **[Jira MCP Server](https://github.com/ahmetbarut/jira-mcp)** A modular and extensible MCP server designed to interact with Jira Cloud, providing tools to query boards, issues, and user data — ideal for integrating Jira with AI agents, bots, or automation systems
